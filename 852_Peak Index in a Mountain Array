@@ -1,0 +1,7 @@
+class Solution:
+    def peakIndexInMountainArray(self, arr: list[int]) -> int:
+        m=max(arr)
+        for i in range(len(arr)):
+            if arr[i]==m:
+                return i
+        
